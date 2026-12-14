@@ -96,9 +96,9 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: Le Xuan Ha
+- Họ và tên: Lê Xuân Hạ
 - Mã học viên: 2A202603571
-- Lớp: <!-- Điền -->
+- Lớp: K5 Track 1 L3A
 - Bài đã chọn: A · Keeply
 
 | Trạm | Ở đâu |
