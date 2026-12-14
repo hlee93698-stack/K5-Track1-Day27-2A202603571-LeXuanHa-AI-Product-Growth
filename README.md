@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L2 · Giữ chân tuần 4 theo đợt: đợt 3 (sau chiến dịch quảng cáo lớn) chỉ còn 20% so với mốc 35,5% của hai đợt đầu, ĐỎ.
+- Luật chạy đầu tiên: Luật 1 ⏹, vì W4 của đợt 3 là 20% < 30,5% (mốc − 5 điểm), đã đủ W0–W4 với khoảng 4.000 người, nên thứ Hai này dừng kênh quảng cáo đã mang đợt đó về.
+- Tôi sẽ KHÔNG: tăng ngân sách quảng cáo hay mở chiến dịch mới để bù số đăng ký khi người từ quảng cáo không ở lại, vì mỗi người trả tiền đang mất khoảng 12,3 tháng mới hoàn vốn CAC 420.000đ.
